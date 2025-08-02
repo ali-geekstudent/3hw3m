@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        background:white;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .root {
+        background: #222;
+        padding: 30px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 0 20px #000;
+        animation: slideDown 0.5s ease;
+    }
+
+    button {
+        margin: 10px;
+        padding: 10px 16px;
+        font-size: 16px;
+        background: #444;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #666;
+    }
+
+    h2 {
+        margin-top: 20px;
+        font-size: 28px;
+        animation: color 1s infinite alternate;
+    }
+
+    @keyframes slideDown {
+        from {
+            transform: translateY(-20px);
+        }
+
+        to {
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes color {
+        from {
+            transform: scale(1);
+        }
+
+        to {
+            transform: scale(1.05);
+        }
+    }
+</style>
+
+<body>
+
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
